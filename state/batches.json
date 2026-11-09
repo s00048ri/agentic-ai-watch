@@ -2039,7 +2039,7 @@
     "submitted": "2026-11-02T16:18:22.293486Z"
   },
   "msgbatch_01FBeZESSJ8LDHUTkjiLQbVi": {
-    "collected": false,
+    "collected": true,
     "items": [
       {
         "attempts": 0,
@@ -2384,7 +2384,7 @@
         "url": "https://aws.amazon.com/blogs/machine-learning/four-layers-of-context-engineering-for-production-ai-agents-how-deep-insight-applies-them-in-working-code"
       },
       {
-        "attempts": 0,
+        "attempts": 1,
         "content_hash": null,
         "detected": "2026-11-09",
         "doc_type": "tech-blog",
@@ -2564,7 +2564,7 @@
         "url": "https://aws.amazon.com/blogs/machine-learning/servicenow-on-behalf-of-token-exchange-with-bedrock-agentcore-gateway"
       },
       {
-        "attempts": 0,
+        "attempts": 1,
         "content_hash": null,
         "detected": "2026-11-09",
         "doc_type": "tech-blog",
@@ -3653,6 +3653,52 @@
     "run_id": "2026-11-02",
     "stage": "stage1",
     "submitted": "2026-11-02T00:17:44.902266Z"
+  },
+  "msgbatch_01QxxHVrT8G2Z193WxVwrTuK": {
+    "collected": false,
+    "items": [
+      {
+        "attempts": 1,
+        "content_hash": null,
+        "detected": "2026-11-09",
+        "doc_type": "tech-blog",
+        "id": "2c79fc3401f9552c0148ad6cf8dfcecf71dc1f77",
+        "language": "en",
+        "lastmod": "2026-11-04T23:34:52.852Z",
+        "org_id": "fiddler-ai",
+        "published": "2026-11-04",
+        "relevance": {
+          "confidence": 0.6,
+          "label": "product-offering"
+        },
+        "stage": "stage2",
+        "title": "Govern AI Agents: 7 Practices Before Autonomy | Fiddler AI Blog",
+        "url": "https://www.fiddler.ai/blog/govern-ai-agents-before-independent-operation"
+      },
+      {
+        "attempts": 1,
+        "content_hash": null,
+        "detected": "2026-11-09",
+        "doc_type": "tech-blog",
+        "id": "903f3d6e677960b5e57a3f5c77dc0ad8f23ff38b",
+        "language": "en",
+        "lastmod": null,
+        "org_id": "amazon",
+        "published": "2026-11-06",
+        "relevance": {
+          "confidence": 0.6,
+          "label": "product-offering"
+        },
+        "stage": "stage2",
+        "title": "Govern AI agent access with Okta Cross App Access and Amazon Bedrock AgentCore \u2013 Part 2",
+        "url": "https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2"
+      }
+    ],
+    "model": "claude-haiku-5-5",
+    "reserved_tokens": 22079,
+    "run_id": "2026-11-09",
+    "stage": "stage2",
+    "submitted": "2026-11-09T09:52:33.742718Z"
   },
   "msgbatch_01RfHZe4Fy4qLK9cHNv2goYL": {
     "collected": true,

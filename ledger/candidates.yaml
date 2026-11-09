@@ -28,7 +28,7 @@
   lead_route: people
   lead_detail: named in the team's Phase 3 proposals and contact lists (2026-10)
   first_seen: '2026-10-14'
-  mentions: 4
+  mentions: 5
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -300,7 +300,7 @@
   lead_route: people
   lead_detail: named in the team's Phase 3 proposals and contact lists (2026-10)
   first_seen: '2026-10-14'
-  mentions: 1
+  mentions: 2
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -492,7 +492,7 @@
   lead_route: official-mention
   lead_detail: 'named in dataiku page 2026-09-30: https://www.dataiku.com/company/news/dataiku-named-snowflake-ai-data-cloud-product-partner-of-the-year'
   first_seen: '2026-10-14'
-  mentions: 3
+  mentions: 4
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -980,7 +980,7 @@
   lead_route: official-mention
   lead_detail: 'named in google page 2026-10-13: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability'
   first_seen: '2026-10-19'
-  mentions: 1
+  mentions: 2
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -1012,7 +1012,7 @@
   lead_route: official-mention
   lead_detail: 'named in fiddler-ai page 2026-10-17: https://www.fiddler.ai/blog/api-cost-ai-agent-roi'
   first_seen: '2026-10-19'
-  mentions: 2
+  mentions: 3
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -1124,7 +1124,7 @@
   lead_route: official-mention
   lead_detail: 'named in amazon page 2026-10-16: https://aws.amazon.com/blogs/machine-learning/introducing-reflection-beam-an-open-weight-model-for-agentic-coding-on-aws'
   first_seen: '2026-10-19'
-  mentions: 3
+  mentions: 5
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -1244,7 +1244,7 @@
   lead_route: official-mention
   lead_detail: 'named in anthropic page 2026-09-28: https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation'
   first_seen: '2026-10-26'
-  mentions: 4
+  mentions: 5
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -1404,7 +1404,7 @@
   lead_route: official-mention
   lead_detail: 'named in sierra-ai page 2026-10-19: https://sierra.ai/blog/holiday-readiness'
   first_seen: '2026-10-26'
-  mentions: 2
+  mentions: 4
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -1412,7 +1412,7 @@
   lead_route: official-mention
   lead_detail: 'named in sierra-ai page 2026-10-19: https://sierra.ai/blog/holiday-readiness'
   first_seen: '2026-10-26'
-  mentions: 2
+  mentions: 4
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -1420,7 +1420,7 @@
   lead_route: official-mention
   lead_detail: 'named in anthropic page 2026-10-14: https://www.anthropic.com/news/anthropic-partners-with-allen-institute-and-howard-hughes-medical-institute'
   first_seen: '2026-10-26'
-  mentions: 1
+  mentions: 2
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -1452,7 +1452,7 @@
   lead_route: official-mention
   lead_detail: 'named in sierra-ai page 2026-10-19: https://sierra.ai/blog/meet-the-ai-agent-engineer'
   first_seen: '2026-10-26'
-  mentions: 2
+  mentions: 5
   official_confirmation_url: null
   decision: pending
   decided: null
@@ -1788,6 +1788,294 @@
   lead_route: official-mention
   lead_detail: 'named in fiddler-ai page 2026-10-22: https://www.fiddler.ai/blog/verified-data-agentic-ai-reliability'
   first_seen: '2026-11-03'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Chubbies
+  lead_route: official-mention
+  lead_detail: 'named in sierra-ai page 2026-10-26: https://sierra.ai/blog/bye-bye-bots'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Alfred P. Sloan Foundation
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Simons Foundation
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Schmidt Sciences
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Renaissance Philanthropy
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: National Science Foundation
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: CAS
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: HHMI Janelia Research Campus
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Space Telescope Science Institute
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Wellcome Sanger Institute
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: The Francis Crick Institute
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Imperial College London
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: EMBL
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Gladstone Institutes
+  lead_route: official-mention
+  lead_detail: 'named in anthropic page 2026-10-29: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Fry's Electronics
+  lead_route: official-mention
+  lead_detail: 'named in sierra-ai page 2026-10-26: https://sierra.ai/blog/outcome-based-pricing-for-ai-agents'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Zhipu AI
+  lead_route: official-mention
+  lead_detail: 'named in lg page 2026-11-03: https://www.lgresearch.ai/news/view?seq=678'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Alibaba
+  lead_route: official-mention
+  lead_detail: 'named in lg page 2026-11-03: https://www.lgresearch.ai/news/view?seq=678'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Spring Labs
+  lead_route: official-mention
+  lead_detail: 'named in sierra-ai page 2026-11-05: https://sierra.ai/blog/sierra-acquires-anon'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Cloud Security Alliance
+  lead_route: official-mention
+  lead_detail: 'named in fiddler-ai page 2026-11-04: https://www.fiddler.ai/blog/why-enterprises-need-ai-agent-inventory'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: U Mobile
+  lead_route: official-mention
+  lead_detail: 'named in amazon page 2026-11-04: https://aws.amazon.com/blogs/machine-learning/how-u-mobile-built-agentic-telco-operations-with-amazon-bedrock-agentcore'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Axrail
+  lead_route: official-mention
+  lead_detail: 'named in amazon page 2026-11-04: https://aws.amazon.com/blogs/machine-learning/how-u-mobile-built-agentic-telco-operations-with-amazon-bedrock-agentcore'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: JPMorganChase
+  lead_route: official-mention
+  lead_detail: 'named in sierra-ai page 2026-11-05: https://sierra.ai/blog/jpmorganchase-hall-of-innovation'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Chase
+  lead_route: official-mention
+  lead_detail: 'named in sierra-ai page 2026-11-05: https://sierra.ai/blog/jpmorganchase-hall-of-innovation'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: ServiceNow
+  lead_route: official-mention
+  lead_detail: 'named in amazon page 2026-11-03: https://aws.amazon.com/blogs/machine-learning/servicenow-on-behalf-of-token-exchange-with-bedrock-agentcore-gateway'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: WeightWatchers
+  lead_route: official-mention
+  lead_detail: 'named in sierra-ai page 2026-10-26: https://sierra.ai/blog/agent-development-life-cycle'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Okta
+  lead_route: official-mention
+  lead_detail: 'named in amazon page 2026-11-06: https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-1'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Uber Eats
+  lead_route: official-mention
+  lead_detail: 'named in amazon page 2026-11-06: https://www.aboutamazon.com/news/company-news/amazon-news-today-top-stories-company'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: CrowdStrike
+  lead_route: official-mention
+  lead_detail: 'named in fiddler-ai page 2026-11-03: https://www.fiddler.ai/blog/fiddler-joins-crowdstrike'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Federal Reserve
+  lead_route: official-mention
+  lead_detail: 'named in fiddler-ai page 2026-11-04: https://www.fiddler.ai/blog/sr-26-2-model-risk-management-guidance'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Office of the Comptroller of the Currency
+  lead_route: official-mention
+  lead_detail: 'named in fiddler-ai page 2026-11-04: https://www.fiddler.ai/blog/sr-26-2-model-risk-management-guidance'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Federal Deposit Insurance Corporation
+  lead_route: official-mention
+  lead_detail: 'named in fiddler-ai page 2026-11-04: https://www.fiddler.ai/blog/sr-26-2-model-risk-management-guidance'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Tines
+  lead_route: official-mention
+  lead_detail: 'named in amazon page 2026-11-06: https://aws.amazon.com/blogs/machine-learning/how-greenlight-financial-built-an-autonomous-soc-solution-on-amazon-bedrock-agentcore'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Card Network
+  lead_route: official-mention
+  lead_detail: 'named in amazon page 2026-11-06: https://aws.amazon.com/blogs/machine-learning/how-greenlight-financial-built-an-autonomous-soc-solution-on-amazon-bedrock-agentcore'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: ThirdLove
+  lead_route: official-mention
+  lead_detail: 'named in sierra-ai page 2026-10-26: https://sierra.ai/blog/what-is-an-AI-agent-why-does-my-business-need-one'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: ADT
+  lead_route: official-mention
+  lead_detail: 'named in sierra-ai page 2026-10-26: https://sierra.ai/blog/what-is-an-AI-agent-why-does-my-business-need-one'
+  first_seen: '2026-11-09'
+  mentions: 1
+  official_confirmation_url: null
+  decision: pending
+  decided: null
+- name: Casper
+  lead_route: official-mention
+  lead_detail: 'named in sierra-ai page 2026-10-26: https://sierra.ai/blog/what-is-an-AI-agent-why-does-my-business-need-one'
+  first_seen: '2026-11-09'
   mentions: 1
   official_confirmation_url: null
   decision: pending
