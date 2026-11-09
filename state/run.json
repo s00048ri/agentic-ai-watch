@@ -5,10 +5,10 @@
     "detected": 238,
     "keyword_passed": 28,
     "stage1_sent": 28,
-    "stage1_passed": 0,
-    "stage2_sent": 0,
+    "stage1_passed": 27,
+    "stage2_sent": 38,
     "recorded": 0,
-    "carried_over": 17
+    "carried_over": 4
   },
   "new_entry_ids": [],
   "manual_watch_points": [
@@ -27,7 +27,10 @@
   "fetch_errors": [
     "clevva: https://clevva.com/: HTTP 404 for https://clevva.com/sitemap_index.xml"
   ],
-  "unreadable_pages": [],
+  "unreadable_pages": [
+    "openai: [OpenAI expands partnership with Oracle to bring its apps to ChatGPT](https://openai.com/index/oracle-apps-in-chatgpt) (HTTP 403 for https://openai.com/index/oracle-apps-in-chatgpt)",
+    "openai: [Measuring how AI agents handle everyday wet-lab science](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) (HTTP 403 for https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science)"
+  ],
   "budget_stopped": false,
   "candidate_changes": [],
   "digest_posted": false
