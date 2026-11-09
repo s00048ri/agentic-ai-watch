@@ -1996,7 +1996,7 @@
   lead_route: official-mention
   lead_detail: 'named in amazon page 2026-11-06: https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-1'
   first_seen: '2026-11-09'
-  mentions: 1
+  mentions: 2
   official_confirmation_url: null
   decision: pending
   decided: null

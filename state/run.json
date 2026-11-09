@@ -7,7 +7,7 @@
     "stage1_sent": 28,
     "stage1_passed": 27,
     "stage2_sent": 40,
-    "recorded": 36,
+    "recorded": 37,
     "carried_over": 4
   },
   "new_entry_ids": [
@@ -46,7 +46,8 @@
     "e9f9267107825c0af6b422d45c1a7eeb0314bbdd",
     "bf2d48f56f27f944bb0b4d768b088498ca47d844",
     "c66c42b2a35e9bae24a49a1b8cd116b3b0db8ad5",
-    "d0d9ffdbbef509700f689ba2c01ca959c80afd13"
+    "d0d9ffdbbef509700f689ba2c01ca959c80afd13",
+    "903f3d6e677960b5e57a3f5c77dc0ad8f23ff38b"
   ],
   "manual_watch_points": [
     "Fujitsu: https://global.fujitsu/en-global/pr/news",
@@ -121,7 +122,8 @@
     "SiriusXM: 5 mentions",
     "ThirdLove: new (sierra-ai)",
     "ADT: new (sierra-ai)",
-    "Casper: new (sierra-ai)"
+    "Casper: new (sierra-ai)",
+    "Okta: 2 mentions"
   ],
-  "digest_posted": false
+  "digest_posted": true
 }

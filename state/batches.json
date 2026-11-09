@@ -3655,7 +3655,7 @@
     "submitted": "2026-11-02T00:17:44.902266Z"
   },
   "msgbatch_01QxxHVrT8G2Z193WxVwrTuK": {
-    "collected": false,
+    "collected": true,
     "items": [
       {
         "attempts": 1,
